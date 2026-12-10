@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  I design and ship clean, responsive software — from native Android applications like <strong>Meowsic</strong> to developer-focused web tools like <strong>Typero</strong>.<br />
-  Focused on thoughtful architecture, fluid UI, and practical open-source engineering.
+  I build native Android apps like <strong>Meowsic</strong> and developer web tools like <strong>Typero</strong>.<br />
+  Focused on clean architecture, responsive UI, and practical open-source engineering.
 </p>
 
 <!-- Social & Live GitHub Metrics Strip -->
