@@ -1,15 +1,15 @@
 <!-- Hero Header & First Glance -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Siddharth+%F0%9F%91%8B;Android+%26+Kotlin+Developer;Full-Stack+Web+Builder;Open+Source+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Siddharth+%F0%9F%91%8B;Android+%26+Kotlin+Developer;Full-Stack+Web+Builder" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <code>Android &amp; Kotlin</code> · <code>Jetpack Compose</code> · <code>Full-Stack Web</code> · <code>Open Source</code>
+  <code>Android &amp; Kotlin</code> · <code>Jetpack Compose</code> · <code>Full-Stack Web</code>
 </p>
 
 <p align="center">
   I build native Android apps like <strong>Meowsic</strong> and developer web tools like <strong>Typero</strong>.<br />
-  Focused on clean architecture, responsive UI, and practical open-source engineering.
+  Focused on clean architecture, responsive UI, and polished software engineering.
 </p>
 
 <!-- Social & Live GitHub Metrics Strip -->
@@ -66,24 +66,6 @@
 
 <br />
 
-<!-- Live GitHub Analytics Dashboard -->
-<h2 align="center">GitHub Analytics</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=siddharthcodes-7&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=siddharthcodes-7&theme=tokyonight" alt="GitHub Profile Details and Contribution Graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=siddharthcodes-7&theme=tokyonight" alt="GitHub Profile Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=siddharthcodes-7&theme=tokyonight" alt="Top Languages by Repo" />
-</p>
-
-<br />
-
 <!-- Collapsible Coding Journey -->
 <details>
   <summary><strong>More about my coding journey &amp; current focus</strong></summary>
@@ -91,6 +73,6 @@
   <ul>
     <li>Currently building <strong>Meowsic</strong> (native Kotlin &amp; Jetpack Compose Android music player) and <strong>Typero</strong> (real-code typing platform for LeetCode practice).</li>
     <li>Focused on mobile architecture, clean full-stack web interfaces, and cloud workflows.</li>
-    <li>Open to collaborating on open-source Android, Kotlin, and web projects — reach out on LinkedIn or Discord (<code>__surya_o</code>).</li>
+    <li>Open to collaborating on Android, Kotlin, and web projects — reach out on LinkedIn or Discord (<code>__surya_o</code>).</li>
   </ul>
 </details>
